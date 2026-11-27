@@ -1,0 +1,2 @@
+# FOTO
+all foto
